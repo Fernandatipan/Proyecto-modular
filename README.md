@@ -2,8 +2,10 @@
 APE 1
 # Sistema de gestión de restaurante
 
-**Carera:** Tecnología de la Información
+**Carrera:** Tecnología de la Información
+
 **Estudiante:** Fernanda Noemi Tipán Cantuña
+
 **Nivel:** Segundo
 
 ## Descripción
